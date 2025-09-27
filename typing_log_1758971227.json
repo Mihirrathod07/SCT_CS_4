@@ -1,0 +1,156 @@
+[
+  {
+    "time": 1758971197.4433587,
+    "timestr": "Sat Sep 27 16:36:37 2025",
+    "keysym": "Shift_L",
+    "char": "",
+    "state": 8
+  },
+  {
+    "time": 1758971197.7213056,
+    "timestr": "Sat Sep 27 16:36:37 2025",
+    "keysym": "H",
+    "char": "H",
+    "state": 9
+  },
+  {
+    "time": 1758971197.866697,
+    "timestr": "Sat Sep 27 16:36:37 2025",
+    "keysym": "I",
+    "char": "I",
+    "state": 9
+  },
+  {
+    "time": 1758971198.0458038,
+    "timestr": "Sat Sep 27 16:36:38 2025",
+    "keysym": "i",
+    "char": "i",
+    "state": 8
+  },
+  {
+    "time": 1758971198.1603088,
+    "timestr": "Sat Sep 27 16:36:38 2025",
+    "keysym": "i",
+    "char": "i",
+    "state": 8
+  },
+  {
+    "time": 1758971198.2877002,
+    "timestr": "Sat Sep 27 16:36:38 2025",
+    "keysym": "i",
+    "char": "i",
+    "state": 8
+  },
+  {
+    "time": 1758971198.9090567,
+    "timestr": "Sat Sep 27 16:36:38 2025",
+    "keysym": "space",
+    "char": " ",
+    "state": 8
+  },
+  {
+    "time": 1758971199.2652915,
+    "timestr": "Sat Sep 27 16:36:39 2025",
+    "keysym": "Shift_L",
+    "char": "",
+    "state": 8
+  },
+  {
+    "time": 1758971199.5339282,
+    "timestr": "Sat Sep 27 16:36:39 2025",
+    "keysym": "H",
+    "char": "H",
+    "state": 9
+  },
+  {
+    "time": 1758971199.636377,
+    "timestr": "Sat Sep 27 16:36:39 2025",
+    "keysym": "o",
+    "char": "o",
+    "state": 8
+  },
+  {
+    "time": 1758971200.4433784,
+    "timestr": "Sat Sep 27 16:36:40 2025",
+    "keysym": "w",
+    "char": "w",
+    "state": 8
+  },
+  {
+    "time": 1758971200.5928,
+    "timestr": "Sat Sep 27 16:36:40 2025",
+    "keysym": "space",
+    "char": " ",
+    "state": 8
+  },
+  {
+    "time": 1758971200.7383041,
+    "timestr": "Sat Sep 27 16:36:40 2025",
+    "keysym": "a",
+    "char": "a",
+    "state": 8
+  },
+  {
+    "time": 1758971201.0642812,
+    "timestr": "Sat Sep 27 16:36:41 2025",
+    "keysym": "r",
+    "char": "r",
+    "state": 8
+  },
+  {
+    "time": 1758971201.2156365,
+    "timestr": "Sat Sep 27 16:36:41 2025",
+    "keysym": "e",
+    "char": "e",
+    "state": 8
+  },
+  {
+    "time": 1758971201.3385854,
+    "timestr": "Sat Sep 27 16:36:41 2025",
+    "keysym": "space",
+    "char": " ",
+    "state": 8
+  },
+  {
+    "time": 1758971204.5444722,
+    "timestr": "Sat Sep 27 16:36:44 2025",
+    "keysym": "y",
+    "char": "y",
+    "state": 8
+  },
+  {
+    "time": 1758971204.6362386,
+    "timestr": "Sat Sep 27 16:36:44 2025",
+    "keysym": "o",
+    "char": "o",
+    "state": 8
+  },
+  {
+    "time": 1758971204.7417665,
+    "timestr": "Sat Sep 27 16:36:44 2025",
+    "keysym": "u",
+    "char": "u",
+    "state": 8
+  },
+  {
+    "time": 1758971204.9630635,
+    "timestr": "Sat Sep 27 16:36:44 2025",
+    "keysym": "space",
+    "char": " ",
+    "state": 8
+  },
+  {
+    "time": 1758971208.9176068,
+    "timestr": "Sat Sep 27 16:36:48 2025",
+    "keysym": "Shift_R",
+    "char": "",
+    "state": 8
+  },
+  {
+    "time": 1758971209.336843,
+    "timestr": "Sat Sep 27 16:36:49 2025",
+    "keysym": "question",
+    "char": "?",
+    "state": 9
+  }
+]
